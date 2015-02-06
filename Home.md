@@ -2,7 +2,7 @@
 Here is our location for progress updates and change logs.
 
 ```
-@ Website link is currently in the works, check back later!
+Website link is currently in the works, check back later!
 ```
 
 ### What is Aviator Flight Plan?
