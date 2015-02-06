@@ -15,7 +15,7 @@ Title: Today's Date + Change log (ex. 2-5-2015 Change log)
 Body: Make a list of what changes you have made
 
 ### Authors and Contributors
-This project was made completely by the Aviator Flight Plan Team consisting of students from Sycamore High School including: Ben Cohen (@bcohen116), Griffin Ramsey (),
+This project was made completely by the Aviator Flight Plan Team consisting of students from Sycamore High School including: Ben Cohen, Griffin Ramsey,
 
 ### Support or Contact
 Have any questions? Email us at AviatorFlightPlan@gmail.com
