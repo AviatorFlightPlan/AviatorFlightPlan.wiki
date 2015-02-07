@@ -6,7 +6,7 @@ Website link is currently in the works, check back later!
 ```
 
 ### What is Aviator Flight Plan?
-Aviator Flight Plan is a website for Sycamore Community Schools showcasing the accomplishments of students and faculty around the district.
+Aviator Flight Plan is a website for Sycamore Community Schools striving to give students information about opportunities around the district. From volunteer options, to work experience, there is an opportunity for everyone here at Aviator Flight Plan.
 
 ###Developers
 Use this format when entering change log data:
