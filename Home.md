@@ -14,4 +14,4 @@ Aviator Flight Plan is a team committed to creating a website for Sycamore Commu
 This project was made completely by the Aviator Flight Plan Team consisting of students from Sycamore High School including current project managers: Ben Cohen, and Griffin Ramsey.
 
 ### Support or Contact
-Have any questions? Email us at AviatorFlightPlan@gmail.com
+Have any questions? Email us at wheatleya@sycamoreschools.org
