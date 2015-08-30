@@ -2,6 +2,7 @@
 
 ```
 Website link is currently in the works, check back later!
+[Project Page Located Here](https://github.com/AviatorFlightPlan/AviatorFlightPlan)
 ```
 
 ### What is GitHub?
