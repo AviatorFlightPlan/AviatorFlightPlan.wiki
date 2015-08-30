@@ -2,9 +2,9 @@
 
 ```
 Website link is currently in the works, check back later!
-[Project Page Located Here](https://github.com/AviatorFlightPlan/AviatorFlightPlan)
-```
 
+```
+[Project Page Located Here](https://github.com/AviatorFlightPlan/AviatorFlightPlan)
 ### What is GitHub?
 We use GitHub as a source control resource so that our team of developers can all work on the same project at once. Our entire website is stored here.
 
